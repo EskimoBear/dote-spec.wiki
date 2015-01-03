@@ -2,8 +2,8 @@ eson implements the programmable declarative language model as an extension to t
 
 | eson | example | programmable declarative language model |
 |------|---------|-----------------------------------------|
-|declaration| `"name": "value"` |statement|
-|program |`{"name": "value"}`| statement sequence|
+|declaration| `"key": "value"` |statement|
+|program |`{"key": "value"}`| statement sequence|
 |NA|| empty statement|
 |let|`"&let":["red","blue"]`| variable creation |
 |attribute|`"$blue": "$red"`| variable-variable binding |
