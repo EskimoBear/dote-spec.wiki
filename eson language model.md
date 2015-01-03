@@ -6,8 +6,8 @@ eson implements the programmable declarative language model as an extension to t
 |program |`{"name": "value"}`| statement sequence|
 |NA|| empty statement|
 |let|`"$let":["red","blue"]`| variable creation |
-|NA|| variable-variable binding |
-|attribute|`"variable": "value"`| value creation |
+|attribute|`"$blue": "$red"`| variable-variable binding |
+|attribute|`"red": "#ff0000"`| value creation |
 |NA|| conditional |
 |NA|| pattern matching |
 |single |`{"procedure": ["param"]}`| procedure application and then substitution |
