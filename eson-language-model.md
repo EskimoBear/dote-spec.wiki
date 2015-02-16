@@ -11,6 +11,6 @@ eson implements the programmable declarative language model as an extension to t
 |NA|| conditional |
 |NA|| pattern matching |
 |single |`{"procedure":["param1"]}`| procedure application and then substitution |
-|weak-single |`"procedure": ["param"]`| procedure application |
+|call |`"procedure": ["param"]`| procedure application |
 
 Procedure application can occur with or without substitution of the resulting procedure result. This is due to the non-recursive definition of a JSON object i.e. a JSON object is a JSON value but a JSON object consists of pairs NOT values.
