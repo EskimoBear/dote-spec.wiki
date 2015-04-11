@@ -7,7 +7,7 @@ eson implements the programmable declarative language model as an extension to J
 |NA|| empty statement|
 |let|`"&let":["red","blue"]`| variable creation |
 |attribute|`"$blue": "$red"`| variable-variable binding |
-|attribute|`"red": "#ff0000"`| value creation |
+|attribute|`"red": "#ff0000"`| value creation (and simultaneous variable creation)|
 |NA|| conditional |
 |NA|| pattern matching |
 |single |`{"proc":["arg"]}`| procedure application and then substitution |
