@@ -1,4 +1,4 @@
-eson implements the programmable declarative language model as an extension to the descriptive declarative language model of JSON.
+eson implements the programmable declarative language model as an extension to JSON.
 
 | eson | example | programmable declarative language model |
 |------|---------|-----------------------------------------|
