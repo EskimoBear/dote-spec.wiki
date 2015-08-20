@@ -4,8 +4,3 @@ JSON can be defined in terms of the descriptive declarative kernel language mode
 |------|---------|----------------------------------|
 |pair  | `"key": "value"` | simultaneous variable and value creation| 
 |object| `{"key": "value"}`| statement sequence|
-|  NA  | | separate variable creation |
-|  NA  | | variable-variable binding  |
-|  NA  | | empty statement   |
-
-While the model is not complete, eson reuses the semantics of this model in it's internal implementation. eson does not define separate syntax for statements, statement sequences and simultaneous variable and value creation. As a result, eson documents are interpreted as valid JSON by JSON parsers.
