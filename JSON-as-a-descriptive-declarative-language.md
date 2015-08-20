@@ -2,8 +2,7 @@ JSON can be defined in terms of the descriptive declarative kernel language mode
 
 | JSON | example |descriptive declarative language model |
 |------|---------|----------------------------------|
-|pair  | `"key": "value"`  |     statement            |
-|pair  | `"variable": "value"` | simultaneous variable and value creation| 
+|pair  | `"key": "value"` | simultaneous variable and value creation| 
 |object| `{"key": "value"}`| statement sequence|
 |  NA  | | separate variable creation |
 |  NA  | | variable-variable binding  |
