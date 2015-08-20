@@ -2,7 +2,6 @@ Dote implements the programmable declarative language model as an extension to J
 
 | dote | example | programmable declarative language model |
 |------|---------|-----------------------------------------|
-|declaration| `"key": "value"` |statement|
 |program |`{"key": "value"}`| statement sequence|
 |NA|| empty statement|
 |let|`"&let":["red","blue"]`| variable creation |
